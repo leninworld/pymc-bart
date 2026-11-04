@@ -1,0 +1,123 @@
+{
+  "R1": "Exact suggested exploded calls applied manually. Pinned Ruff has NOT run: Docker-only rule. Remaining formatter risk explicitly disclosed; no format-pass claim.",
+  "R2": {
+    "hook_builds": {
+      "ruff": {
+        "nameWithOwner": "astral-sh/ruff-pre-commit",
+        "pyproject": {
+          "oid": "031e4037a546fd3b5210edeece74e066067f9c7f",
+          "byteSize": 92,
+          "isTruncated": false,
+          "text": "[project]\nname = \"ruff-pre-commit\"\nversion = \"0.0.0\"\ndependencies = [\n    \"ruff==0.17.1\",\n]\n"
+        },
+        "setup": null,
+        "cfg": null
+      },
+      "mypy": {
+        "nameWithOwner": "pre-commit/mirrors-mypy",
+        "pyproject": null,
+        "setup": {
+          "oid": "c8ba269f71a81e796fc43bd9b879cda310297191",
+          "byteSize": 178,
+          "isTruncated": false,
+          "text": "from __future__ import annotations\n\nfrom setuptools import setup\n\n\nsetup(\n    name='pre_commit_placeholder_package',\n    version='0.0.0',\n    install_requires=['mypy==2.4.0'],\n)\n"
+        },
+        "cfg": null
+      },
+      "hooks": {
+        "nameWithOwner": "pre-commit/pre-commit-hooks",
+        "pyproject": null,
+        "setup": {
+          "oid": "3d93aefb2da505dba9c0114404cfaaeee5ad0d3f",
+          "byteSize": 73,
+          "isTruncated": false,
+          "text": "from __future__ import annotations\n\nfrom setuptools import setup\nsetup()\n"
+        },
+        "cfg": {
+          "oid": "14f7a91cd0cbcff25d4e26f16ea8290b5b39da76",
+          "byteSize": 3234,
+          "isTruncated": false,
+          "text": "[metadata]\nname = pre_commit_hooks\nversion = 6.0.0\ndescription = Some out-of-the-box hooks for pre-commit.\nlong_description = file: README.md\nlong_description_content_type = text/markdown\nurl = https://github.com/pre-commit/pre-commit-hooks\nauthor = Anthony Sottile\nauthor_email = asottile@umich.edu\nlicense = MIT\nlicense_files = LICENSE\nclassifiers =\n    Programming Language :: Python :: 3\n    Programming Language :: Python :: 3 :: Only\n    Programming Language :: Python :: Implementation :: CPython\n    Programming Language :: Python :: Implementation :: PyPy\n\n[options]\npackages = find:\ninstall_requires =\n    ruamel.yaml>=0.15\n    tomli>=1.1.0;python_version<\"3.11\"\npython_requires = >=3.9\n\n[options.packages.find]\nexclude =\n    tests*\n    testing*\n\n[options.entry_points]\nconsole_scripts =\n    check-added-large-files = pre_commit_hooks.check_added_large_files:main\n    check-ast = pre_commit_hooks.check_ast:main\n    check-builtin-literals = pre_commit_hooks.check_builtin_literals:main\n    check-case-conflict = pre_commit_hooks.check_case_conflict:main\n    check-docstring-first = pre_commit_hooks.check_docstring_first:main\n    check-executables-have-shebangs = pre_commit_hooks.check_executables_have_shebangs:main\n    check-json = pre_commit_hooks.check_json:main\n    check-merge-conflict = pre_commit_hooks.check_merge_conflict:main\n    check-shebang-scripts-are-executable = pre_commit_hooks.check_shebang_scripts_are_executable:main\n    check-symlinks = pre_commit_hooks.check_symlinks:main\n    check-toml = pre_commit_hooks.check_toml:main\n    check-vcs-permalinks = pre_commit_hooks.check_vcs_permalinks:main\n    check-xml = pre_commit_hooks.check_xml:main\n    check-yaml = pre_commit_hooks.check_yaml:main\n    debug-statement-hook = pre_commit_hooks.debug_statement_hook:main\n    destroyed-symlinks = pre_commit_hooks.destroyed_symlinks:main\n    detect-aws-credentials = pre_commit_hooks.detect_aws_credentials:main\n    detect-private-key = pre_commit_hooks.detect_private_key:main\n    double-quote-string-fixer = pre_commit_hooks.string_fixer:main\n    end-of-file-fixer = pre_commit_hooks.end_of_file_fixer:main\n    file-contents-sorter = pre_commit_hooks.file_contents_sorter:main\n    fix-byte-order-marker = pre_commit_hooks.fix_byte_order_marker:main\n    forbid-new-submodules = pre_commit_hooks.forbid_new_submodules:main\n    mixed-line-ending = pre_commit_hooks.mixed_line_ending:main\n    name-tests-test = pre_commit_hooks.tests_should_end_in_test:main\n    no-commit-to-branch = pre_commit_hooks.no_commit_to_branch:main\n    pre-commit-hooks-removed = pre_commit_hooks.removed:main\n    pretty-format-json = pre_commit_hooks.pretty_format_json:main\n    requirements-txt-fixer = pre_commit_hooks.requirements_txt_fixer:main\n    sort-simple-yaml = pre_commit_hooks.sort_simple_yaml:main\n    trailing-whitespace-fixer = pre_commit_hooks.trailing_whitespace_fixer:main\n\n[bdist_wheel]\nuniversal = True\n\n[coverage:run]\nplugins = covdefaults\n\n[mypy]\ncheck_untyped_defs = true\ndisallow_any_generics = true\ndisallow_incomplete_defs = true\ndisallow_untyped_defs = true\nwarn_redundant_casts = true\nwarn_unused_ignores = true\n\n[mypy-testing.*]\ndisallow_untyped_defs = false\n\n[mypy-tests.*]\ndisallow_untyped_defs = false\n"
+        }
+      }
+    },
+    "offline_build": "Ruff PEP621 project has no build-system declaration; pip default setuptools backend. Other hooks setup.py uses setuptools; precommit-hooks requires ruamel.yaml and tomli only below3.11. Resolved Python3.13 constraints/wheels contain setuptools84.2.1/wheel0.48.0/ruff0.17.1/mypy2.4.0/ruamel.yaml0.19.1/numpy2.5.4/pandas-stubs3.1.0.261029. No hatchling requirement.",
+    "additional_dependencies": [
+      "numpy",
+      "pandas-stubs"
+    ]
+  },
+  "R3": "bartrs0.4.0 metadata requires pymc-bart>=0.12.0, so PyPI0.13.1 was resolved as transitive in tests/docs only. Source import is asserted under /work/source; clean installation force-reinstalls builtwheel and checks utilsSHA, cleanprefix and distribution version. Hooks/build roles do not include PyPIpymc-bart.",
+  "R5": {
+    "3.12-bookworm": {
+      "platform_digest": "sha256:6b8555b2ad1d98bac702ce5bf226c41566408d87efde45b19cbdef9f36fcc998",
+      "annotations": {
+        "com.docker.official-images.bashbrew.arch": "arm64v8",
+        "org.opencontainers.image.base.digest": "sha256:a868351305cd10d4356f86b88e9ac1d1988ef2790bea80c3e560fed8cc068ab5",
+        "org.opencontainers.image.base.name": "buildpack-deps:bookworm",
+        "org.opencontainers.image.created": "2026-10-28T04:28:57Z",
+        "org.opencontainers.image.revision": "3d7e95597e56a415d9e4abc0f15877e005d2cb2e",
+        "org.opencontainers.image.source": "https://github.com/docker-library/python.git#3d7e95597e56a415d9e4abc0f15877e005d2cb2e:3.12/bookworm",
+        "org.opencontainers.image.url": "https://hub.docker.com/_/python",
+        "org.opencontainers.image.version": "3.12.16-bookworm"
+      },
+      "compiler_version": "g++ (Debian 12.2.0-14+deb12u1) 12.2.0"
+    },
+    "3.13-cached": {
+      "platform_digest": "sha256:6d076653dd639a01349a7cdd512801f1a2319dfe850c6481f51a4724856a87e7",
+      "annotations": {
+        "com.docker.official-images.bashbrew.arch": "arm64v8",
+        "org.opencontainers.image.base.digest": "sha256:713468e310395862392894a4dea5996eb8f6f76498c74dcbd37613e0f740096f",
+        "org.opencontainers.image.base.name": "buildpack-deps:bookworm",
+        "org.opencontainers.image.created": "2026-10-06T04:33:04Z",
+        "org.opencontainers.image.revision": "d2a898cb88e46203577eabc62cdcf6e92aaee176",
+        "org.opencontainers.image.source": "https://github.com/docker-library/python.git#d2a898cb88e46203577eabc62cdcf6e92aaee176:3.13/bookworm",
+        "org.opencontainers.image.url": "https://hub.docker.com/_/python",
+        "org.opencontainers.image.version": "3.13.16-bookworm"
+      },
+      "compiler_version": "g++ (Debian 12.2.0-14+deb12u1) 12.2.0"
+    },
+    "3.14-bookworm": {
+      "platform_digest": "sha256:85721b39ede6757d798fcf9b560418986bc0f8db774ca3469cc655a0c46db349",
+      "annotations": {
+        "com.docker.official-images.bashbrew.arch": "arm64v8",
+        "org.opencontainers.image.base.digest": "sha256:a868351305cd10d4356f86b88e9ac1d1988ef2790bea80c3e560fed8cc068ab5",
+        "org.opencontainers.image.base.name": "buildpack-deps:bookworm",
+        "org.opencontainers.image.created": "2026-10-28T04:28:09Z",
+        "org.opencontainers.image.revision": "01dcc3d31fcd879f9af36e097bd96328a457f4bd",
+        "org.opencontainers.image.source": "https://github.com/docker-library/python.git#01dcc3d31fcd879f9af36e097bd96328a457f4bd:3.14/bookworm",
+        "org.opencontainers.image.url": "https://hub.docker.com/_/python",
+        "org.opencontainers.image.version": "3.14.10-bookworm"
+      },
+      "compiler_version": "g++ (Debian 12.2.0-14+deb12u1) 12.2.0"
+    }
+  },
+  "R7": {
+    "base_workflows": [
+      {
+        "path": ".github/workflows/post-release.yml",
+        "oid": "5526a27c9697697e1fee851adb91e54414f21b61",
+        "text": "name: Post-release\non:\n  release:\n    types: [published, released]\n  workflow_dispatch:\n\njobs:\n  changelog:\n    name: Update changelog\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n        with:\n          ref: main\n      - uses: rhysd/changelog-from-release/action@v3\n        with:\n          file: CHANGELOG.md\n          github_token: ${{ secrets.GITHUB_TOKEN }}\n          commit_summary_template: 'update changelog for %s changes'\n"
+      },
+      {
+        "path": ".github/workflows/publish-to-test-pypi.yml",
+        "oid": "039800721708515b21d23dd705afd0eac9b5a034",
+        "text": "name: Publish tagged releases to PyPI and TestPyPI\n\non:\n  release:\n    types:\n      - created\n\njobs:\n  build-n-publish:\n    name: Build and publish Python distributions to PyPI and TestPyPI\n    runs-on: ubuntu-latest\n    steps:\n    - uses: actions/checkout@master\n    - name: Set up Python 3.11\n      uses: actions/setup-python@v3\n      with:\n        python-version: \"3.11\"\n\n    - name: Install pypa/build\n      run: >-\n        python -m\n        pip install\n        build\n        --user\n    - name: Build a binary wheel and a source tarball\n      run: >-\n        python -m\n        build\n        --sdist\n        --wheel\n        --outdir dist/\n\n    - name: Publish distribution to Test PyPI\n      uses: pypa/gh-action-pypi-publish@release/v1\n      with:\n        password: ${{ secrets.TEST_PYPI_API_TOKEN }}\n        repository_url: https://test.pypi.org/legacy/\n\n    - name: Publish distribution to PyPI\n      if: startsWith(github.ref, 'refs/tags')\n      uses: pypa/gh-action-pypi-publish@release/v1\n      with:\n        password: ${{ secrets.PYPI_API_TOKEN }}\n"
+      },
+      {
+        "path": ".github/workflows/test.yml",
+        "oid": "2a35201c8fb643698eed70562313360154452edf",
+        "text": "name: Run tests\n\non:\n  push:\n    branches:\n      - main\n  pull_request:\n\njobs:\n  test:\n    runs-on: ubuntu-latest\n    strategy:\n      matrix:\n        python-version: [\"3.12\", \"3.13\", \"3.14\"]\n        linker: [cvm, numba]\n\n    name: Tests py${{ matrix.python-version }} ${{ matrix.linker }}\n    steps:\n      - uses: actions/checkout@v2\n        with:\n          fetch-depth: 0\n\n      - name: Set up Python ${{ matrix.python-version }}\n        uses: conda-incubator/setup-miniconda@v2\n        with:\n          channels: conda-forge, defaults\n          channel-priority: true\n          python-version: ${{ matrix.python-version }}\n          auto-update-conda: true\n\n      - name: Install pymc_bart\n        shell: bash -l {0}\n        run: |\n          conda install pip\n          pip install -r requirements-dev.txt\n          pip install .\n          python --version\n          conda list\n          pip freeze\n      - name: Run tests\n        shell: bash -l {0}\n        run: |\n          python -m pytest -vv --cov=pymc_bart --cov-report=term --cov-report=xml tests\n        env:\n          PYTENSOR_FLAGS: linker=${{ matrix.linker }}\n\n      - name: Upload coverage to Codecov\n        uses: codecov/codecov-action@v1\n        with:\n          env_vars: OS,PYTHON\n          name: codecov-umbrella\n          fail_ci_if_error: false\n"
+      }
+    ],
+    "interpretation": "Complete current tree has THREE workflows. Tests push limited to main; post-release only release/workflow_dispatch; publish-to-test-pypi only release.created. Diagnostic branch triggers only the one new validation job. Packet/workflow.yml is inert copy; actual engine file .github/workflows/bart110-validation.yml.",
+    "official_action_v4": {
+      "ref": {
+        "target": {
+          "oid": "ea165f8d65b6e75b540449e92b4886f43607fa02"
+        }
+      }
+    }
+  },
+  "runtime": false
+}
